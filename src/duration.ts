@@ -12,3 +12,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
   for (let i = 0; i < items.length; i += size) out.push(items.slice(i, i + size));
   return out;
 }
+// rev 7 (2026-12-16): update options (check=140ms, ref=7e90)
